@@ -10,8 +10,8 @@ function Sidebar() {
           onClick={() => navigate("/")}
           className="flex items-center gap-3 pl-8 cursor-pointer"
         >
-          <img className="w-6" src={assets.spotify_logo} alt="home" />
-          <p className="font-bold">Spotify</p>
+          <img className="w-6" src={assets.home_icon} alt="home" />
+          <p className="font-bold">Home</p>
         </div>
         <div className="flex items-center gap-3 pl-8 cursor-pointer">
           <img className="w-6" src={assets.search_icon} alt="home" />
